@@ -122,8 +122,8 @@ GEM
       cgi (>= 0.3.3)
     erubi (1.13.1)
     ffi (1.17.2)
-    formtastic (4.0.0)
-      actionpack (>= 5.2.0)
+    formtastic (5.0.0)
+      actionpack (>= 6.0.0)
     formtastic_i18n (0.7.0)
     globalid (1.2.1)
       activesupport (>= 6.1)
@@ -201,6 +201,8 @@ GEM
     nokogiri (1.18.8-arm64-darwin)
       racc (~> 1.4)
     nokogiri (1.18.8-x86_64-darwin)
+      racc (~> 1.4)
+    nokogiri (1.18.8-x86_64-linux-gnu)
       racc (~> 1.4)
     orm_adapter (0.5.0)
     pp (0.6.2)
@@ -352,7 +354,7 @@ DEPENDENCIES
   byebug
   capybara (>= 3.26)
   devise
-  formtastic (~> 4.0)
+  formtastic (~> 5.0)
   image_processing (~> 1.2)
   jbuilder (~> 2.7)
   listen (~> 3.3)

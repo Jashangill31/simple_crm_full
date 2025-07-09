@@ -21,7 +21,7 @@ gem 'devise'
 gem 'activeadmin', '~> 3.3'
 
 # Correct Formtastic version for ActiveAdmin compatibility
-gem 'formtastic', '~> 4.0'
+gem 'formtastic', '~> 5.0'
 
 
 
