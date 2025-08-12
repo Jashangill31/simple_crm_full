@@ -9,7 +9,7 @@ gem 'sass-rails', '>= 6'
 
 gem 'turbo-rails'
 gem 'stimulus-rails'
-gem 'jbuilder', '~> 2.7'
+gem 'jbuilder', '~> 2.14'
 gem 'bootsnap', '>= 1.4.4', require: false
 gem 'actionview', '~> 7.2.2'
 
