@@ -4,7 +4,7 @@ ruby '3.1.2'
 
 gem 'rails', '~> 7.2.2', '>= 7.2.2.1'
 gem 'sqlite3', '~> 1.6'
-gem 'puma', '~> 6.0'
+gem 'puma', '~> 7.1'
 gem 'sass-rails', '>= 6'
 
 gem 'turbo-rails'
