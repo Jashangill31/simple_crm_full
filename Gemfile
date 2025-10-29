@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 ruby '3.1.2'
 
-gem 'rails', '~> 7.2.2', '>= 7.2.2.1'
+gem 'rails', '~> 7.2.3'
 gem 'sqlite3', '~> 1.6'
 gem 'puma', '~> 6.0'
 gem 'sass-rails', '>= 6'
