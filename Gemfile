@@ -18,7 +18,7 @@ gem 'actionview', '~> 7.2.2'
 gem 'devise'
 
 # Admin interface
-gem 'activeadmin', '~> 3.3'
+gem 'activeadmin', '~> 3.4'
 
 # Correct Formtastic version for ActiveAdmin compatibility
 gem 'formtastic', '~> 4.0'
